@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Rock Paper Scissors</title>
+    <style>
+      .title {
+        text-align: center;
+        font-size: 40px;
+      }
+      .imgcontainer {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .rockbutton {
+        background-color: orange;
+        width: 150px;
+        height: 150px;
+        margin-right: 50px;
+        border-radius: 100%;
+        border-color: white;
+      }
+      .paperbutton {
+        background-color: orange;
+        width: 150px;
+        height: 150px;
+        margin-right: 50px;
+        border-radius: 100%;
+        border-color: white;
+        font-size: 15px;
+      }
+      .scissorbutton {
+        background-color: orange;
+        width: 150px;
+        height: 150px;
+        border-radius: 100%;
+        border-color: white;
+        border-radius: 100%;
+        font-size: 15px;
+        contain: content;
+      }
+      .rockbutton:hover {
+        cursor: pointer;
+      }
+      .paperbutton:hover {
+        cursor: pointer;
+      }
+      .scissorbutton:hover {
+        cursor: pointer;
+      }
+      .scissorimg {
+        border-radius: 100%;
+      }
+      .paperimg {
+        border-radius: 100%;
+      }
+      .rockimg {
+        border-radius: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <p class = "title"><strong>Rock Paper Scissors<strong></p>
+    <p>
+      <div class="imgcontainer">
+      <button
+        class="rockbutton"
+        onclick="
+          const randomNumber = Math.random();
+          let computerMove = '';
+          if (randomNumber >= 0 && randomNumber < 1 / 3) {
+            computerMove = `Rock`;
+          } else if (randomNumber >= 1 / 3 && randomNumber < 2 / 3) {
+            computerMove = `Paper`;
+          } else if (randomNumber >= 2 / 3 && randomNumber < 1) {
+            computerMove = `Scissors`;
+          }
+          console.log(`Computer Move: ${computerMove}`);
+          let result = '';
+          if (computerMove === `Rock`) {
+            result = `It's a tie!`;
+          } else if (computerMove === `Paper`) {
+            result = `You Lose!`;
+          } else if (computerMove === `Scissors`) {
+            result = `You Win!`;
+          }
+          alert(
+            `You picked Rock. The Computer picked ${computerMove}. ${result}`,
+          );
+        "
+      ><img
+          class="rockimg"
+          src="game/rock.jfif"
+          alt="Rock"
+          width="100px"
+          height="100px"
+          border-radius="100%"
+        Rock
+    </button>
+      <button
+        class="paperbutton"
+        onclick="
+          let Number = Math.random();
+          let computerMove1 = '';
+          if (Number >= 0 && Number < 1 / 3) {
+            computerMove1 = 'Rock';
+          } else if (Number >= 1 / 3 && Number < 2 / 3) {
+            computerMove1 = 'Paper';
+          } else if (Number >= 2 / 3 && Number < 1) {
+            computerMove1 = 'Scissors';
+          }
+          console.log(`Computer Move: ${computerMove1}`);
+          let result1 = '';
+          if (computerMove1 === 'Rock') {
+            result1 = 'You Win!';
+          } else if (computerMove1 === 'Paper') {
+            result1 = 'It\'s a tie!';
+          } else if (computerMove1 === 'Scissors') {
+            result1 = 'You Lose!';
+          }
+          alert(
+            `You picked Paper. The Computer picked ${computerMove1}.${result1}`,
+          );
+          console.log(
+            `You picked Paper. The Computer picked ${computerMove1}.${result1}`,
+          );
+        "
+      >
+        <img
+          class="paperimg"
+          src="game/paper.jpg"
+          alt="Paper"
+          width="100px"
+          height="100px"
+          border-radius="100%"
+        />
+        
+      </button>
+      <button
+        class="scissorbutton"
+        onclick="
+          let Number1 = Math.random();
+          let computerMove2 = '';
+          if (Number1 >= 0 && Number1 < 1 / 3) {
+            computerMove2 = 'Rock';
+          } else if (Number1 >= 1 / 3 && Number1 < 2 / 3) {
+            computerMove2 = 'Paper';
+          } else if (Number1 >= 2 / 3 && Number1 < 1) {
+            computerMove2 = 'Scissors';
+          }
+          console.log(`Computer Move: ${computerMove2}`);
+          let result2 = '';
+          if (computerMove2 === 'Rock') {
+            result2 = `You Lose!`;
+          } else if (computerMove2 === 'Paper') {
+            result2 = `You Win!`;
+          } else if (computerMove2 === 'Scissors') {
+            result2 = `It's a tie!`;
+          }
+          alert(
+            `You picked Scissors.The Computer picked ${computerMove2}.${result2}`,
+          );
+        "
+      >
+        <img
+          class="scissorimg"
+          src="game/scissor.jfif "
+          alt="Scissors"
+          width="100px"
+          height="100px"
+          border-radius="100%"
+        />
+      </button>
+ </div>
+   </p>
+  </body>
+</html>
